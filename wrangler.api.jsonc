@@ -1,0 +1,15 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "jirau-omnichannel-api",
+  "main": "src/worker/netlify-api.ts",
+  "compatibility_date": "2026-11-27",
+  "workers_dev": true,
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "jirau-omnichannel",
+      "database_id": "d85ff51d-a7a7-4569-9b5a-b48b2aea68ca",
+      "migrations_dir": "migrations"
+    }
+  ]
+}
